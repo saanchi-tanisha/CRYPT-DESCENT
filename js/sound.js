@@ -1,10 +1,5 @@
-// ============================================================
-// sound.js: sound effects made in code (no files needed)
-// ============================================================
-
 let audioCtx = null;
 
-// Browsers only allow sound after a key press or click
 function unlockAudio() {
   if (!audioCtx) {
     try {
