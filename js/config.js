@@ -22,6 +22,7 @@ const WEAPONS = [
   { name: 'Runeblade',    atk: 7 },
 ];
 
+// sprite names and actions
 const ENEMY_TYPES = {
   rat:      { name: 'Giant Rat', hp: 4,  atk: 1, xp: 3,  minDepth: 1, weight: 5, sight: 5, wobble: false, fallback: '#8a6d4b', glyph: 'r' },
   slime:    { name: 'Slime',     hp: 6,  atk: 1, xp: 4,  minDepth: 1, weight: 4, sight: 4, wobble: true,  fallback: '#3fbf5f', glyph: 's' },
