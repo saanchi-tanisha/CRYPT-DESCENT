@@ -38,8 +38,8 @@ function drawTitle() {
 
   ctx.fillStyle = '#d8d2c4';
   ctx.font = '18px monospace';
-  ctx.fillText('Ten floors. One life. Every dungeon is different.', W / 2, 215);
-  ctx.fillText('Find the stairs. Mind the dark.', W / 2, 245);
+  ctx.fillText('10 floors and only 1 life. Every dungeon is different.', W / 2, 215);
+  ctx.fillText('Find the stairs(stay safe from the dark)', W / 2, 245);
 
   ctx.fillStyle = '#7fd6ff';
   ctx.fillText('[ N ]   New run', W / 2, 330);
