@@ -34,16 +34,16 @@ You're an adventurer with a torch and a  sword. Start at the top of a dungeon an
 ## Things to know
 
 - Monsters move when you move as soon as they notice you.
-- **Slimes split** when you hit them but don't kill them, so fight them carefully.
-- **You level up** by defeating monsters. Each level gives you more health and attack.
+- **Slimes split** when you hit them but don't kill them.
+- **You level up** by defeating monsters where each level gives you more health and attack.
 
 <img width="997" height="681" alt="Screenshot 2026-12-12 203011" src="https://github.com/user-attachments/assets/62d70d98-139d-4b15-8a86-7390e73bdead" />
 
 ## Items
 
-- **Potions (!):** heal you when you press Q.
-- **Gold ($):** adds to your score.
-- **Weapons (/):** better ones are found deeper in the dungeon(they all look the same, will improve as I keep building on this project).
+- **Potions :** heal you when you press Q.
+- **Gold :** adds to your score.
+- **Weapons :** better ones are found deeper in the dungeon(they all look the same, will improve as I keep building on this project).
 
 ## Monsters
 
