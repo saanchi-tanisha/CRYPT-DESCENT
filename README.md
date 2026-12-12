@@ -82,4 +82,4 @@ cd CRYPT-DESCENT
 
 ## AI disclosure
 
-I used AI to plan the game's structure, especially how to place the tiles. I typed, tested, and fixed the code myself, and I found and fixed the assets in place through asset packs I found on the web
+I used AI to plan the game's structure, specifically how to place the tiles. I typed, tested, and fixed the code myself, and I found and fixed the assets in place through asset packs I found on the web
