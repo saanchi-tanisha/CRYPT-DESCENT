@@ -4,8 +4,6 @@ A top-down dungeon crawler where you go down ten floors with one life. Every run
 
 **[Play it here](https://saanchi-tanisha.github.io/CRYPT-DESCENT/)** 
 
-![Gameplay]("https://github.com/user-attachments/assets/87722e82-d6da-44a2-b3ff-8a4a2720b89c")
-
 ## What is it?
 
 You're an adventurer with a torch and a  sword. Start at the top of a dungeon and find the stairs on each floor. The stairs get you deeper, and the deeper you go, the nastier and more powerful the monsters become.You can only see what your torch lights up. Rooms you've already passed stay dim on your map, so you can find your way back. Monsters wait in the dark until they spot you, then they chase.If you die, the run is over and your progress is erased. Your best score gets recorded.
