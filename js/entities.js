@@ -1,7 +1,3 @@
-// ============================================================
-// entities.js: creating the player and enemies
-// ============================================================
-
 function createPlayer(x, y) {
   return {
     x, y,
