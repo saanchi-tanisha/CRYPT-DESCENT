@@ -4,8 +4,7 @@ A top-down dungeon crawler where you go down ten floors with one life. Every run
 
 **[Play it here](https://saanchi-tanisha.github.io/CRYPT-DESCENT/)** 
 
-![Gameplay](<img width="1076" height="767" alt="Screenshot 2026-12-12 203051" src="https://github.com/user-attachments/assets/87722e82-d6da-44a2-b3ff-8a4a2720b89c" />
-)
+![Gameplay]("https://github.com/user-attachments/assets/87722e82-d6da-44a2-b3ff-8a4a2720b89c")
 
 ## What is it?
 
